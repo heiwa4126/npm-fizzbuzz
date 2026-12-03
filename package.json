@@ -43,7 +43,8 @@
 		"publish:npmjs": "npm publish --access=public",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"npm-package-json-lint": "~11.3.0"
